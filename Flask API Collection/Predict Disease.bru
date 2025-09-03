@@ -1,0 +1,21 @@
+meta {
+  name: Predict Disease
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:5000/predict
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "symptoms": "fever, cough"
+  }
+}

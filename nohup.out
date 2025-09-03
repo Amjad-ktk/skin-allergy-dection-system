@@ -1,0 +1,26 @@
+ImportError: could not import gobject (error was: ModuleNotFoundError("No module named 'gi'"))
+
+** (nemo:65573): WARNING **: 19:58:39.475: pygobject initialization failed
+
+** (nemo:65573): WARNING **: 19:58:39.475: nemo_python_init_python failed
+Nemo-Share-Message: 19:58:40.393: Called "net usershare info" but it failed: 'net usershare' returned error 255: net usershare: cannot open usershare directory /var/lib/samba/usershares. Error No such file or directory
+Please ask your system administrator to enable user sharing.
+
+ImportError: could not import gobject (error was: ModuleNotFoundError("No module named 'gi'"))
+
+** (nemo:66548): WARNING **: 20:02:18.942: pygobject initialization failed
+
+** (nemo:66548): WARNING **: 20:02:18.942: nemo_python_init_python failed
+Nemo-Share-Message: 20:02:19.325: Called "net usershare info" but it failed: 'net usershare' returned error 255: net usershare: cannot open usershare directory /var/lib/samba/usershares. Error No such file or directory
+Please ask your system administrator to enable user sharing.
+
+Nemo-Share-Message: 21:34:35.456: Called "net usershare info" but it failed: 'net usershare' returned error 255: net usershare: cannot open usershare directory /var/lib/samba/usershares. Error No such file or directory
+Please ask your system administrator to enable user sharing.
+
+error: Could not find thumbnail in zip file
+error: Could not find thumbnail in zip file
+error: Could not find thumbnail in zip file
+Opening in existing browser session.
+[98075:98075:0100/000000.043851:ERROR:zygote_linux.cc(664)] write: Broken pipe (32)
+
+(nemo:66548): Gtk-CRITICAL **: 05:22:00.128: gtk_widget_destroy: assertion 'GTK_IS_WIDGET (widget)' failed

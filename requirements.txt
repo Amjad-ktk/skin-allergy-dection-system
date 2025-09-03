@@ -1,0 +1,11 @@
+Flask
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+spacy
+wordcloud
+scikit-learn
+torch
+torchvision 

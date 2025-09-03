@@ -1,0 +1,28 @@
+# Ignore Python bytecode files
+__pycache__/
+*.py[cod]
+
+# Ignore virtual environment
+env/
+
+# Ignore data files
+*.csv
+*.pkl
+
+# Ignore static files
+static/
+
+# Ignore client build artifacts
+client/*.rar
+client/my-app/node_modules/
+client/my-app/build/
+
+# Ignore system files
+.DS_Store
+*.log
+*.swp
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+dataset
+dataset_split

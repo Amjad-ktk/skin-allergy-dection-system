@@ -1,0 +1,15 @@
+meta {
+  name: Predict Image Model 2
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:5000/predict_image_model2
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  image: @file(/home/aaqib/proj/College/amjad/dataset/1. Eczema 1677/v-stasis-dermatitis-175.jpg)
+}
